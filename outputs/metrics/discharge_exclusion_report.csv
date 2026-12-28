@@ -1,0 +1,6 @@
+discharge_disposition_id,Encounter_Count,description
+11,1642,Expired
+13,399,Hospice / home
+14,372,Hospice / medical facility
+19,8,"Expired at home. Medicaid only, hospice."
+20,2,"Expired in a medical facility. Medicaid only, hospice."

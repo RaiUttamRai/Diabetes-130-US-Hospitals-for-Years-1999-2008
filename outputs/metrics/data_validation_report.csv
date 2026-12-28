@@ -1,0 +1,12 @@
+Validation_Check,Result
+Total records,99343
+Total columns,48
+Unique encounters,99343
+Unique patients,69990
+Duplicate rows,0
+Duplicate encounter IDs,0
+Total missing values,0
+Question mark placeholders,0
+Negative numerical values,0
+Excluded discharge codes remaining,0
+Invalid target values,0

@@ -1,0 +1,9 @@
+Metric,Value
+Original records,101766.0
+Excluded records,2423.0
+Remaining records,99343.0
+Original columns,50.0
+Removed columns,2.0
+Remaining columns,48.0
+Record retention percentage,97.62
+Record exclusion percentage,2.38
