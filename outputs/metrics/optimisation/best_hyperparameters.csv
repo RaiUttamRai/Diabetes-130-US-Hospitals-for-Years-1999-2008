@@ -1,0 +1,5 @@
+Model,min_samples_split,min_samples_leaf,max_depth,criterion,class_weight,ccp_alpha
+Standalone_Tree,25,50,8,entropy,balanced,0.0
+Hybrid_Membership,25,50,8,entropy,balanced,0.0
+Hybrid_Distance,25,50,8,entropy,balanced,0.0
+Hybrid_Combined,25,50,8,entropy,balanced,0.0

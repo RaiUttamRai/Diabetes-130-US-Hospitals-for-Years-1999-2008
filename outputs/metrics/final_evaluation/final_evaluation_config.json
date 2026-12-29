@@ -1,0 +1,27 @@
+{
+    "random_state": 42,
+    "testing_encounters": 19802,
+    "testing_patients": 13998,
+    "positive_cases": 2216,
+    "patient_overlap": 0,
+    "encounter_overlap": 0,
+    "primary_metric": "Average_Precision",
+    "primary_standalone_model": "Standalone_Tree",
+    "primary_hybrid_model": "Hybrid_Membership",
+    "best_development_model": "Hybrid_Membership",
+    "decision_thresholds": {
+        "Standalone_Tree": 0.53,
+        "Hybrid_Membership": 0.53,
+        "Hybrid_Distance": 0.54,
+        "Hybrid_Combined": 0.54
+    },
+    "bootstrap_method": "Paired patient-level bootstrap",
+    "bootstrap_repetitions": 1000,
+    "confidence_level": 0.95,
+    "model_refitting_on_test": false,
+    "threshold_selection_on_test": false,
+    "calibration_fitting_on_test": false,
+    "test_dataset_used": true,
+    "final_evaluation_completed": true,
+    "primary_comparison_conclusion": "The confidence interval includes zero. The experiment does not establish a reliable difference in Average Precision."
+}
