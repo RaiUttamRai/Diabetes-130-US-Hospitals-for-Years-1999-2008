@@ -1,0 +1,4 @@
+Pipeline,Training_Records,Input_Features,Output_Features,Validation
+Decision Tree,79541,67,2454,Passed
+K-Means Standard,79541,8,8,Passed
+K-Means Log + Standard,79541,8,8,Passed
