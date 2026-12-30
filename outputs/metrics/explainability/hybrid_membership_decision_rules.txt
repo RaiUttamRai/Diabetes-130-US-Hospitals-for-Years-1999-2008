@@ -1,0 +1,430 @@
+|--- original__numerical__previous_acute_visits <= 1.500000
+|   |--- original__categorical__discharge_disposition_id_1 <= 0.500000
+|   |   |--- original__categorical__discharge_disposition_id_22 <= 0.500000
+|   |   |   |--- original__numerical__total_previous_visits <= 0.500000
+|   |   |   |   |--- original__categorical__discharge_disposition_id_5 <= 0.500000
+|   |   |   |   |   |--- original__categorical__discharge_disposition_id_3 <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses <= 6.500000
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint <= 70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint >  70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses >  6.500000
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_23 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_23 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__discharge_disposition_id_3 >  0.500000
+|   |   |   |   |   |   |--- original__numerical__age_midpoint <= 80.000000
+|   |   |   |   |   |   |   |--- original__categorical__admission_type_id_6 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__admission_type_id_6 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__age_midpoint >  80.000000
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_427 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_427 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__categorical__discharge_disposition_id_5 >  0.500000
+|   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 3.964286
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  3.964286
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 1.651515
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  1.651515
+|   |   |   |   |   |   |   |--- original__numerical__insulin_used <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__insulin_used >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- original__numerical__total_previous_visits >  0.500000
+|   |   |   |   |--- original__categorical__discharge_disposition_id_6 <= 0.500000
+|   |   |   |   |   |--- original__categorical__diag_1_V57 <= 0.500000
+|   |   |   |   |   |   |--- original__categorical__admission_type_id_5 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_5 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_5 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__admission_type_id_5 >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__num_medications <= 25.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__num_medications >  25.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__diag_1_V57 >  0.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 2.055556
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  2.055556
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__categorical__discharge_disposition_id_6 >  0.500000
+|   |   |   |   |   |--- original__categorical__diag_1_715 <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses <= 7.500000
+|   |   |   |   |   |   |   |--- original__numerical__procedures_per_day <= 0.387500
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__procedures_per_day >  0.387500
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses >  7.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_2_682 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_2_682 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__diag_1_715 >  0.500000
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Other <= 0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Other >  0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- original__categorical__discharge_disposition_id_22 >  0.500000
+|   |   |   |--- original__numerical__number_diagnoses <= 8.500000
+|   |   |   |   |--- original__categorical__medical_specialty_Unknown <= 0.500000
+|   |   |   |   |   |--- original__categorical__medical_specialty_InternalMedicine <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__procedures_per_day <= 0.414286
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day <= 4.708333
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day >  4.708333
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__procedures_per_day >  0.414286
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__medical_specialty_InternalMedicine >  0.500000
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__categorical__medical_specialty_Unknown >  0.500000
+|   |   |   |   |   |--- original__numerical__procedures_per_day <= 0.309524
+|   |   |   |   |   |   |--- original__numerical__time_in_hospital <= 3.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__time_in_hospital >  3.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__procedures_per_day >  0.309524
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- original__numerical__number_diagnoses >  8.500000
+|   |   |   |   |--- original__numerical__medication_dose_decrease_count <= 0.500000
+|   |   |   |   |   |--- original__numerical__num_lab_procedures <= 61.500000
+|   |   |   |   |   |   |--- original__categorical__age_[60-70) <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__num_medications <= 11.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__num_medications >  11.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__age_[60-70) >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day <= 3.950000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day >  3.950000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__num_lab_procedures >  61.500000
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 8.687500
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  8.687500
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__medication_dose_decrease_count >  0.500000
+|   |   |   |   |   |--- original__categorical__medical_specialty_Unknown <= 0.500000
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__medical_specialty_Unknown >  0.500000
+|   |   |   |   |   |   |--- class: 1
+|   |--- original__categorical__discharge_disposition_id_1 >  0.500000
+|   |   |--- original__numerical__previous_acute_visits <= 0.500000
+|   |   |   |--- original__numerical__number_diagnoses <= 6.500000
+|   |   |   |   |--- original__categorical__diag_1_group_Circulatory <= 0.500000
+|   |   |   |   |   |--- original__numerical__time_in_hospital <= 3.500000
+|   |   |   |   |   |   |--- original__categorical__medical_specialty_Pediatrics-Endocrinology <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__active_diabetes_medication_count <= 3.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__active_diabetes_medication_count >  3.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__medical_specialty_Pediatrics-Endocrinology >  0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__time_in_hospital >  3.500000
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Respiratory <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital <= 12.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital >  12.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Respiratory >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint <= 70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint >  70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__categorical__diag_1_group_Circulatory >  0.500000
+|   |   |   |   |   |--- original__categorical__race_Unknown <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__num_procedures <= 4.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_group_Genitourinary <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_group_Genitourinary >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__num_procedures >  4.500000
+|   |   |   |   |   |   |   |--- original__categorical__pioglitazone_No <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__pioglitazone_No >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__race_Unknown >  0.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 3.900000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  3.900000
+|   |   |   |   |   |   |   |--- original__numerical__num_procedures <= 2.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__num_procedures >  2.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- original__numerical__number_diagnoses >  6.500000
+|   |   |   |   |--- original__numerical__time_in_hospital <= 6.500000
+|   |   |   |   |   |--- original__numerical__age_midpoint <= 60.000000
+|   |   |   |   |   |   |--- original__categorical__diag_3_250.02 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_250 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_250 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_3_250.02 >  0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__age_midpoint >  60.000000
+|   |   |   |   |   |   |--- original__categorical__diag_3_413 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_401 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_401 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_3_413 >  0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__numerical__time_in_hospital >  6.500000
+|   |   |   |   |   |--- original__numerical__time_in_hospital <= 10.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 3.118056
+|   |   |   |   |   |   |   |--- original__numerical__insulin_used <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__insulin_used >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  3.118056
+|   |   |   |   |   |   |   |--- original__numerical__num_lab_procedures <= 43.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__num_lab_procedures >  43.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__time_in_hospital >  10.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 2.074176
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint <= 70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__age_midpoint >  70.000000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  2.074176
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_group_Circulatory <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_3_group_Circulatory >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |--- original__numerical__previous_acute_visits >  0.500000
+|   |   |   |--- original__numerical__number_diagnoses <= 7.500000
+|   |   |   |   |--- original__categorical__diag_1_428 <= 0.500000
+|   |   |   |   |   |--- original__categorical__diag_2_414 <= 0.500000
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Neoplasms <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 38.750000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  38.750000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__diag_2_group_Neoplasms >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 10.875000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  10.875000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__diag_2_414 >  0.500000
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 18.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  18.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__categorical__diag_1_428 >  0.500000
+|   |   |   |   |   |--- original__categorical__change_No <= 0.500000
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__change_No >  0.500000
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures <= 47.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures >  47.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- original__numerical__number_diagnoses >  7.500000
+|   |   |   |   |--- original__numerical__num_medications <= 17.500000
+|   |   |   |   |   |--- original__categorical__metformin_Steady <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 16.875000
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital <= 8.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital >  8.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  16.875000
+|   |   |   |   |   |   |   |--- original__numerical__a1c_tested <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__a1c_tested >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__metformin_Steady >  0.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 10.500000
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day <= 1.816667
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day >  1.816667
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  10.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- original__numerical__num_medications >  17.500000
+|   |   |   |   |   |--- original__numerical__medications_per_day <= 13.750000
+|   |   |   |   |   |   |--- original__categorical__admission_type_id_2 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_410 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_410 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__admission_type_id_2 >  0.500000
+|   |   |   |   |   |   |   |--- original__categorical__medical_specialty_Unknown <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__medical_specialty_Unknown >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__medications_per_day >  13.750000
+|   |   |   |   |   |   |--- original__numerical__num_procedures <= 1.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__num_procedures >  1.500000
+|   |   |   |   |   |   |   |--- class: 0
+|--- original__numerical__previous_acute_visits >  1.500000
+|   |--- original__numerical__number_inpatient <= 4.500000
+|   |   |--- original__numerical__number_inpatient <= 1.500000
+|   |   |   |--- original__numerical__previous_acute_visits <= 3.500000
+|   |   |   |   |--- original__categorical__diag_3_401 <= 0.500000
+|   |   |   |   |   |--- original__categorical__insulin_Steady <= 0.500000
+|   |   |   |   |   |   |--- original__categorical__diag_1_682 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_786 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_786 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_1_682 >  0.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__insulin_Steady >  0.500000
+|   |   |   |   |   |   |--- original__categorical__diag_3_group_Genitourinary <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__has_previous_inpatient <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- original__numerical__has_previous_inpatient >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__diag_3_group_Genitourinary >  0.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__categorical__diag_3_401 >  0.500000
+|   |   |   |   |   |--- original__numerical__medications_per_day <= 6.416667
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses <= 6.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__number_diagnoses >  6.500000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__medications_per_day >  6.416667
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- original__numerical__previous_acute_visits >  3.500000
+|   |   |   |   |--- original__numerical__num_medications <= 21.500000
+|   |   |   |   |   |--- original__numerical__medications_per_day <= 5.416667
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures <= 42.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures >  42.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__medications_per_day >  5.416667
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 8.250000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  8.250000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__num_medications >  21.500000
+|   |   |   |   |   |--- class: 0
+|   |   |--- original__numerical__number_inpatient >  1.500000
+|   |   |   |--- original__categorical__insulin_Down <= 0.500000
+|   |   |   |   |--- original__numerical__number_inpatient <= 3.500000
+|   |   |   |   |   |--- original__categorical__admission_type_id_1 <= 0.500000
+|   |   |   |   |   |   |--- original__categorical__metformin_Steady <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day <= 12.250000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__medications_per_day >  12.250000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__metformin_Steady >  0.500000
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_6 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__discharge_disposition_id_6 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__admission_type_id_1 >  0.500000
+|   |   |   |   |   |   |--- original__categorical__diag_3_403 <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_2_707 <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_2_707 >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- original__categorical__diag_3_403 >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 7.707143
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  7.707143
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__number_inpatient >  3.500000
+|   |   |   |   |   |--- original__numerical__total_previous_visits <= 10.500000
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 28.750000
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 4.792857
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  4.792857
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  28.750000
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__numerical__total_previous_visits >  10.500000
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- original__categorical__insulin_Down >  0.500000
+|   |   |   |   |--- original__numerical__num_procedures <= 3.500000
+|   |   |   |   |   |--- original__categorical__diag_1_486 <= 0.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 3.816667
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital <= 4.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__time_in_hospital >  4.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  3.816667
+|   |   |   |   |   |   |   |--- original__numerical__number_inpatient <= 2.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__number_inpatient >  2.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__diag_1_486 >  0.500000
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__num_procedures >  3.500000
+|   |   |   |   |   |--- original__categorical__admission_type_id_1 <= 0.500000
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- original__categorical__admission_type_id_1 >  0.500000
+|   |   |   |   |   |   |--- class: 1
+|   |--- original__numerical__number_inpatient >  4.500000
+|   |   |--- original__numerical__previous_acute_visits <= 7.500000
+|   |   |   |--- original__numerical__total_previous_visits <= 5.500000
+|   |   |   |   |--- original__numerical__time_in_hospital <= 6.500000
+|   |   |   |   |   |--- original__numerical__age_midpoint <= 60.000000
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__age_midpoint >  60.000000
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures <= 45.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__num_lab_procedures >  45.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__time_in_hospital >  6.500000
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- original__numerical__total_previous_visits >  5.500000
+|   |   |   |   |--- original__numerical__lab_procedures_per_day <= 21.166667
+|   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 11.464286
+|   |   |   |   |   |   |--- original__categorical__diag_3_group_Circulatory <= 0.500000
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_group_Circulatory <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__diag_1_group_Circulatory >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__diag_3_group_Circulatory >  0.500000
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day <= 6.464286
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  6.464286
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__lab_procedures_per_day >  11.464286
+|   |   |   |   |   |   |--- original__numerical__num_medications <= 18.500000
+|   |   |   |   |   |   |   |--- original__categorical__gender_Male <= 0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__categorical__gender_Male >  0.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__num_medications >  18.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__lab_procedures_per_day >  21.166667
+|   |   |   |   |   |--- original__numerical__total_previous_visits <= 6.500000
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__total_previous_visits >  6.500000
+|   |   |   |   |   |   |--- class: 1
+|   |   |--- original__numerical__previous_acute_visits >  7.500000
+|   |   |   |--- original__numerical__number_inpatient <= 10.500000
+|   |   |   |   |--- original__numerical__num_lab_procedures <= 38.500000
+|   |   |   |   |   |--- original__numerical__procedures_per_day <= 0.190909
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__numerical__procedures_per_day >  0.190909
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- original__numerical__num_lab_procedures >  38.500000
+|   |   |   |   |   |--- original__categorical__medical_specialty_Unknown <= 0.500000
+|   |   |   |   |   |   |--- original__categorical__change_No <= 0.500000
+|   |   |   |   |   |   |   |--- original__numerical__num_medications <= 20.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__num_medications >  20.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__categorical__change_No >  0.500000
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- original__categorical__medical_specialty_Unknown >  0.500000
+|   |   |   |   |   |   |--- original__numerical__medications_per_day <= 5.071429
+|   |   |   |   |   |   |   |--- original__numerical__num_lab_procedures <= 58.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- original__numerical__num_lab_procedures >  58.500000
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- original__numerical__medications_per_day >  5.071429
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- original__numerical__number_inpatient >  10.500000
+|   |   |   |   |--- class: 1

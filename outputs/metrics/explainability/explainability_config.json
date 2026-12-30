@@ -1,0 +1,20 @@
+{
+    "random_state": 42,
+    "models_analysed": [
+        "Standalone_Tree",
+        "Hybrid_Membership",
+        "Hybrid_Distance",
+        "Hybrid_Combined"
+    ],
+    "primary_standalone_model": "Standalone_Tree",
+    "primary_hybrid_model": "Hybrid_Membership",
+    "permutation_metric": "average_precision",
+    "permutation_repeats": 5,
+    "subgroup_minimum_encounters": 100,
+    "subgroup_minimum_class_count": 20,
+    "model_refitting": false,
+    "threshold_optimisation": false,
+    "test_analysis_type": "Post-hoc exploratory",
+    "cluster_profile_dataset": "Training",
+    "explainability_completed": true
+}

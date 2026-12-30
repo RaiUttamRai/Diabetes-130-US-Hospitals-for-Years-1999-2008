@@ -1,0 +1,5 @@
+Model,Actual_Outcome,Predicted_Outcome,Model_Score,Decision_Threshold,Leaf_ID,Example_Type
+Standalone_Tree,1,1,0.5480075949878146,0.53,15,True_Positive
+Standalone_Tree,0,0,0.35104213499222076,0.53,90,True_Negative
+Standalone_Tree,0,1,0.5482241148364028,0.53,124,False_Positive
+Standalone_Tree,1,0,0.407047819896073,0.53,140,False_Negative

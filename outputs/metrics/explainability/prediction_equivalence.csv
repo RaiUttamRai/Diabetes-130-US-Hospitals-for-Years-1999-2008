@@ -1,0 +1,5 @@
+Model,Exactly_Equal,Equal_Within_Tolerance,Mean_Absolute_Difference,Maximum_Absolute_Difference,Different_Scores
+Standalone_Tree,True,True,0.0,0.0,0
+Hybrid_Membership,False,True,7.649364874922781e-16,4.107825191113079e-15,0
+Hybrid_Distance,False,False,0.05345125087324121,0.6843387907309818,16471
+Hybrid_Combined,False,False,0.053403014908537466,0.630709501560055,16471
